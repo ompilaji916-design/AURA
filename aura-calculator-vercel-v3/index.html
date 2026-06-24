@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Aura Calculator - a fun and serious personality based aura analysis app made by Om." />
+    <title>Aura Calculator</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <form name="aura-feedback" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input type="hidden" name="form-name" value="aura-feedback" />
+      <input name="name" />
+      <input name="contact" />
+      <select name="type"><option>Bug report</option></select>
+      <textarea name="message"></textarea>
+      <input name="page" />
+      <input name="owner_email" value="ompilaji916@gmail.com" />
+      <input name="bot-field" />
+    </form>
+
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

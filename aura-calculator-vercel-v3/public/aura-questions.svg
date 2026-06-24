@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 460">
+  <defs><linearGradient id="a" x1="0" x2="1"><stop stop-color="#161a22"/><stop offset="1" stop-color="#3b1732"/></linearGradient></defs>
+  <rect width="700" height="460" rx="35" fill="url(#a)"/>
+  <g fill="none" stroke="#fff" opacity=".18"><path d="M70 90h560M70 170h560M70 250h560M70 330h560"/></g>
+  <g font-family="Arial" font-weight="700" fill="#fff"><text x="70" y="62" font-size="32">Question Engine</text><text x="70" y="130" font-size="22">Confidence 8/10</text><text x="70" y="210" font-size="22">Discipline 7/10</text><text x="70" y="290" font-size="22">Kindness 9/10</text><text x="70" y="370" font-size="22">Focus 6/10</text></g>
+  <circle cx="555" cy="230" r="88" fill="#ff3d71" opacity=".7"/><circle cx="555" cy="230" r="58" fill="#ffd37a" opacity=".85"/><circle cx="555" cy="230" r="25" fill="#fff"/>
+</svg>

@@ -1,0 +1,10 @@
+{
+  "name": "Aura Calculator V5",
+  "short_name": "AuraOS",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#05050a",
+  "theme_color": "#e50914",
+  "description": "Netflix GTA style aura calculator app",
+  "icons": []
+}
